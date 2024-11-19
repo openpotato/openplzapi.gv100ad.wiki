@@ -4,7 +4,7 @@ The OpenPlzApi.GV100AD library contains classes for parsing GV100AD files.
 
 # Setup
 
-You can install OpenPlzApi.GV100AD via [NuGet](https://www.nuget.org/):
+You can install OpenPlzApi.GV100AD via [NuGet](https://www.nuget.org/packages/OpenPlzApi.GV100AD):
 
 ```
 dotnet add package OpenPlzApi.GV100AD
